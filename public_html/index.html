@@ -1,322 +1,316 @@
 <!DOCTYPE html>
 <html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huella Natural — Adopción de Mascotas</title>
+  <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Huella Natural — Cuidado y adopción de mascotas</title>
-        <meta name="description"
-              content="Conoce, aprende y adopta. Huella Natural acompaña a familias y mascotas con cuidado consciente inspirado en colores de la tierra.">
-        <link rel="icon"
-              href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link
-            href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
-            rel="stylesheet">
-        <link rel="stylesheet" href="CSS/Style.css">
-    </head>
-
-    <body>
-
-        <svg style="display:none" aria-hidden="true">
-    <symbol id="icon-paw" viewBox="0 0 100 100">
-        <ellipse cx="50" cy="66" rx="27" ry="21" />
-        <circle cx="21" cy="37" r="12" />
-        <circle cx="44" cy="17" r="11" />
-        <circle cx="67" cy="17" r="11" />
-        <circle cx="83" cy="39" r="11" />
-    </symbol>
-    <symbol id="icon-arrow" viewBox="0 0 24 24">
-        <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round" />
-    </symbol>
+    <!-- SVG reutilizable para icono de huella -->
+    <svg style="display:none" aria-hidden="true">
+        <symbol id="icon-paw" viewBox="0 0 24 24">
+            <path d="M12 11.5c-2.5 0-4.5 2-4.5 4.5 0 2 1.5 3.5 3.5 3.5 1 0 1.5-.5 2.5-.5s1.5.5 2.5.5c2 0 3.5-1.5 3.5-3.5 0-2.5-2-4.5-4.5-4.5zM6.5 11c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm11 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm-10-4c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm8 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/>
+        </symbol>
     </svg>
 
     <a class="skip-link" href="#inicio">Saltar al contenido</a>
 
+    <!-- Header / Navegación -->
     <header class="site-header" id="site-header">
-        <div class="nav-wrap container">
-            <a href="#inicio" class="logo">
-                <svg class="logo-paw" aria-hidden="true">
-                <use href="#icon-paw"></use>
-                </svg>
-                <span>Huella Natural</span>
+        <div class="container nav-wrap">
+            <a href="#" class="logo">
+                <svg class="logo-paw"><use href="#icon-paw"></use></svg>
+                Huella Natural
             </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
             <nav class="main-nav" id="main-nav">
                 <a href="#inicio">Inicio</a>
                 <a href="#mascotas">Mascotas</a>
+                <a href="#servicios">Servicios</a>
                 <a href="#cuidados">Cuidados</a>
-                <a href="#adopcion">Adopción</a>
-                <a href="#contacto">Contacto</a>
+                <a href="#adopcion">Proceso</a>
             </nav>
-            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false"
-                    aria-controls="main-nav">
-                <span></span><span></span><span></span>
-            </button>
         </div>
     </header>
 
     <main>
-
+        <!-- Hero Section -->
         <section class="hero" id="inicio">
             <div class="hero-decor" aria-hidden="true">
-                <svg class="hero-paw p1">
-                <use href="#icon-paw"></use>
-                </svg>
-                <svg class="hero-paw p2">
-                <use href="#icon-paw"></use>
-                </svg>
-                <svg class="hero-paw p3">
-                <use href="#icon-paw"></use>
-                </svg>
-                <svg class="hero-paw p4">
-                <use href="#icon-paw"></use>
-                </svg>
-                <svg class="hero-paw p5">
-                <use href="#icon-paw"></use>
-                </svg>
+                <svg class="hero-paw p1"><use href="#icon-paw"></use></svg>
+                <svg class="hero-paw p2"><use href="#icon-paw"></use></svg>
+                <svg class="hero-paw p3"><use href="#icon-paw"></use></svg>
+                <svg class="hero-paw p4"><use href="#icon-paw"></use></svg>
+                <svg class="hero-paw p5"><use href="#icon-paw"></use></svg>
             </div>
-            <div class="container hero-inner">
-                <p class="eyebrow">Cuidado animal con raíces</p>
-                <h1>Cada huella<br><em>cuenta una historia</em></h1>
-                <p class="hero-text">Creemos que el cuidado empieza por observar, escuchar y acompañar. Conoce a
-                    nuestros peludos en adopción y aprende a cuidar mejor al que ya vive contigo.</p>
-                <div class="hero-actions">
-                    <a href="#mascotas" class="btn btn-primary">Ver mascotas en adopción</a>
-                    <a href="#cuidados" class="btn btn-outline">Guía de cuidados</a>
+            <div class="container">
+                <div class="hero-inner">
+                    <p class="eyebrow">Refugio & Adopción Responsable</p>
+                    <h1>Encuentra a tu <em>compañero perfecto</em></h1>
+                    <p class="hero-text">Conectamos animales rescatados con hogares llenos de amor. Cada huella deja una marca imborrable en nuestras vidas.</p>
+                    <div class="hero-actions">
+                        <a href="#mascotas" class="btn btn-primary">Ver Mascotas</a>
+                        <a href="#adopcion" class="btn btn-outline">Proceso de Adopción</a>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Rastro decorativo -->
         <div class="paw-trail" aria-hidden="true">
-            <svg class="trail-icon t1">
-            <use href="#icon-paw"></use>
-            </svg>
-            <svg class="trail-icon t2">
-            <use href="#icon-paw"></use>
-            </svg>
-            <svg class="trail-icon t3">
-            <use href="#icon-paw"></use>
-            </svg>
-            <svg class="trail-icon t4">
-            <use href="#icon-paw"></use>
-            </svg>
-            <svg class="trail-icon t5">
-            <use href="#icon-paw"></use>
-            </svg>
+            <svg class="trail-icon t1"><use href="#icon-paw"></use></svg>
+            <svg class="trail-icon t2"><use href="#icon-paw"></use></svg>
+            <svg class="trail-icon t3"><use href="#icon-paw"></use></svg>
+            <svg class="trail-icon t4"><use href="#icon-paw"></use></svg>
+            <svg class="trail-icon t5"><use href="#icon-paw"></use></svg>
         </div>
 
+        <!-- Estadísticas -->
         <section class="stats">
-            <div class="container stats-grid">
-                <div class="stat">
-                    <span class="stat-num">128</span>
-                    <span class="stat-label">huellas adoptadas</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-num">14</span>
-                    <span class="stat-label">años acompañando familias</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-num">6</span>
-                    <span class="stat-label">especialistas en bienestar</span>
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-num">350+</span>
+                        <span class="stat-label">Adopciones exitosas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">120</span>
+                        <span class="stat-label">Rescatados este año</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Amor y compromiso</span>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Sección de Mascotas (Filtros + Tarjetas) -->
         <section class="pets" id="mascotas">
             <div class="container">
                 <p class="eyebrow">Disponibles ahora</p>
                 <h2>Mascotas esperando un hogar</h2>
+                
+                <!-- Botones de Filtro -->
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="gato">Gatos</button>
+                    <button class="filter-btn" data-filter="perro">Perros</button>
+                    <button class="filter-btn" data-filter="otro">Otros</button>
+                </div>
 
+                <!-- Grid de Mascotas (Con data-category corregido) -->
                 <div class="pets-grid">
-                    <article class="pet-card" style="--accent:#B5623A">
+                    <article class="pet-card" data-category="gato">
                         <div class="pet-avatar">🐱</div>
                         <h3>Luna</h3>
-                        <span class="pet-tag">Gata mestiza · 2 años</span>
-                        <p>Curiosa y cariñosa, ama dormir sobre libros abiertos.</p>
+                        <span class="pet-tag">Gato • 2 años</span>
+                        <p>Tranquila, cariñosa y le encanta dormir bajo el sol. Vacunada y esterilizada.</p>
                     </article>
 
-                    <article class="pet-card" style="--accent:#6B7F52">
+                    <article class="pet-card" data-category="perro">
                         <div class="pet-avatar">🐶</div>
-                        <h3>Rocco</h3>
-                        <span class="pet-tag">Perro criollo · 4 años</span>
-                        <p>Compañero fiel, perfecto para caminatas largas.</p>
+                        <h3>Milo</h3>
+                        <span class="pet-tag">Perro • 1 año</span>
+                        <p>Juguetón, con mucha energía. Ideal para familias activas o casas con jardín.</p>
                     </article>
 
-                    <article class="pet-card" style="--accent:#D9A441">
+                    <article class="pet-card" data-category="otro">
                         <div class="pet-avatar">🐰</div>
-                        <h3>Mora</h3>
-                        <span class="pet-tag">Coneja enana · 1 año</span>
-                        <p>Silenciosa y curiosa, adora las hojas de albahaca.</p>
+                        <h3>Tambor</h3>
+                        <span class="pet-tag">Conejo • 8 meses</span>
+                        <p>Muy dócil y curioso. Acostumbrado a convivir en espacios interiores.</p>
                     </article>
 
-                    <article class="pet-card" style="--accent:#8AA07C">
-                        <div class="pet-avatar">🐕</div>
-                        <h3>Tango</h3>
-                        <span class="pet-tag">Perro mestizo · 6 meses</span>
-                        <p>Juguetón sin límites, aprendiendo sus primeros comandos.</p>
+                    <article class="pet-card" data-category="gato">
+                        <div class="pet-avatar">🐱</div>
+                        <h3>Simba</h3>
+                        <span class="pet-tag">Gato • 3 años</span>
+                        <p>Sociable y vocal. Le encanta la compañía de las personas y otros gatos.</p>
                     </article>
 
-                    <article class="pet-card" style="--accent:#A9744F">
-                        <div class="pet-avatar">🐈</div>
-                        <h3>Café</h3>
-                        <span class="pet-tag">Gato siamés · 3 años</span>
-                        <p>Elegante y observador, se lleva muy bien con niños.</p>
+                    <article class="pet-card" data-category="perro">
+                        <div class="pet-avatar">🐶</div>
+                        <h3>Nala</h3>
+                        <span class="pet-tag">Perro • 4 años</span>
+                        <p>Protectora, leal y excelente con niños. Entrenada en comandos básicos.</p>
                     </article>
 
-                    <article class="pet-card" style="--accent:#5C7160">
-                        <div class="pet-avatar">🐩</div>
-                        <h3>Nube</h3>
-                        <span class="pet-tag">Perra pastor · 5 años</span>
-                        <p>Tranquila y protectora, ideal para casa con jardín.</p>
+                    <article class="pet-card" data-category="otro">
+                        <div class="pet-avatar">🐹</div>
+                        <h3>Pepinillo</h3>
+                        <span class="pet-tag">Cayo • 1 año</span>
+                        <p>Tranquilo y de fácil cuidado. Ideal como primera mascota.</p>
                     </article>
                 </div>
             </div>
         </section>
 
+        <!-- Sección de Servicios -->
+        <section class="services" id="servicios">
+            <div class="container">
+                <p class="eyebrow">Lo que ofrecemos</p>
+                <h2>Servicios para el bienestar animal</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <span class="service-icon">🩺</span>
+                        <h3>Atención Veterinaria</h3>
+                        <p>Chequeos generales, vacunación y desparasitación para mascotas rescatadas y adoptadas.</p>
+                    </div>
+                    <div class="service-card">
+                        <span class="service-icon">✂️</span>
+                        <h3>Estética & Aseo</h3>
+                        <p>Baños medicados y corte de pelo adaptados a las necesidades de cada especie.</p>
+                    </div>
+                    <div class="service-card">
+                        <span class="service-icon">🎓</span>
+                        <h3>Asesoría de Conducta</h3>
+                        <p>Talleres y guías para ayudar a tu nueva mascota a adaptarse a su nuevo hogar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Cuidados -->
         <section class="care" id="cuidados">
             <div class="container">
-                <p class="eyebrow">Lo esencial</p>
-                <h2>Cuidados que hacen la diferencia</h2>
-
+                <p class="eyebrow">Guía de tenencia</p>
+                <h2>Cuidados esenciales</h2>
                 <div class="care-grid">
                     <div class="care-card">
-                        <span class="care-icon">🍽️</span>
-                        <h3>Alimentación consciente</h3>
-                        <p>Cada especie tiene su propio ritmo. Ajusta las porciones según edad, tamaño y actividad, y
-                            evita los cambios bruscos de dieta.</p>
+                        <span class="care-icon">🥗</span>
+                        <h3>Alimentación</h3>
+                        <p>Proporciona comida balanceada según la edad, tamaño y necesidades nutricionales de tu mascota.</p>
                     </div>
                     <div class="care-card">
-                        <span class="care-icon">🎾</span>
-                        <h3>Movimiento diario</h3>
-                        <p>El ejercicio no es un lujo, es una necesidad. Paseos, juegos o espacio para explorar
-                            mantienen su cuerpo y mente en equilibrio.</p>
+                        <span class="care-icon">💧</span>
+                        <h3>Hidratación</h3>
+                        <p>Mantén siempre agua limpia y fresca a su disposición en recipientes limpios.</p>
                     </div>
                     <div class="care-card">
-                        <span class="care-icon">🧼</span>
-                        <h3>Higiene con respeto</h3>
-                        <p>El baño y el cepillado no deben ser una lucha. Ve al ritmo del animal y usa productos
-                            pensados para su piel y pelaje.</p>
+                        <span class="care-icon">🏃</span>
+                        <h3>Ejercicio</h3>
+                        <p>Paseos diarios y tiempo de juego activo para mantener su salud física y mental.</p>
                     </div>
                     <div class="care-card">
                         <span class="care-icon">❤️</span>
-                        <h3>Salud preventiva</h3>
-                        <p>Las visitas veterinarias regulares detectan a tiempo lo que a simple vista no se ve. Prevenir
-                            cuesta menos que curar.</p>
+                        <h3>Afecto y Espacio</h3>
+                        <p>Un entorno seguro y atención constante son clave para su desarrollo emocional.</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Proceso de Adopción -->
         <section class="adoption" id="adopcion">
             <div class="container">
-                <p class="eyebrow">Paso a paso</p>
-                <h2>Así es adoptar en Huella Natural</h2>
-
-                <ol class="steps">
-                    <li class="step">
-                        <span class="step-marker"><svg class="step-paw">
-                            <use href="#icon-paw"></use>
-                            </svg></span>
-                        <h3>Conoce</h3>
-                        <p>Visita nuestra galería o el refugio y encuentra la mascota con la que conectes de verdad.</p>
-                    </li>
-                    <li class="step">
-                        <span class="step-marker"><svg class="step-paw">
-                            <use href="#icon-paw"></use>
-                            </svg></span>
-                        <h3>Solicita</h3>
-                        <p>Completa un formulario breve para conocer tu hogar y tu estilo de vida.</p>
-                    </li>
-                    <li class="step">
-                        <span class="step-marker"><svg class="step-paw">
-                            <use href="#icon-paw"></use>
-                            </svg></span>
-                        <h3>Visita</h3>
-                        <p>Coordinamos un encuentro para que ambos se conozcan sin presión.</p>
-                    </li>
-                    <li class="step">
-                        <span class="step-marker"><svg class="step-paw">
-                            <use href="#icon-paw"></use>
-                            </svg></span>
-                        <h3>Adopta</h3>
-                        <p>Firmamos el acta de adopción y te acompañamos durante las primeras semanas.</p>
-                    </li>
-                </ol>
+                <p class="eyebrow">¿Cómo funciona?</p>
+                <h2>Pasos para adoptar</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-marker">
+                            <svg class="step-paw"><use href="#icon-paw"></use></svg>
+                        </div>
+                        <h3>1. Explora</h3>
+                        <p>Elige la mascota que mejor se adapte a tu estilo de vida.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-marker">
+                            <svg class="step-paw"><use href="#icon-paw"></use></svg>
+                        </div>
+                        <h3>2. Solicitud</h3>
+                        <p>Completa el formulario de adopción con tus datos básicos.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-marker">
+                            <svg class="step-paw"><use href="#icon-paw"></use></svg>
+                        </div>
+                        <h3>3. Entrevista</h3>
+                        <p>Platicamos contigo para resolver dudas y coordinar una visita.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-marker">
+                            <svg class="step-paw"><use href="#icon-paw"></use></svg>
+                        </div>
+                        <h3>4. Bienvenida</h3>
+                        <p>Lleva a tu nuevo compañero a casa y empieza la aventura.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section class="cta-band" id="contacto">
-            <div class="container cta-inner">
-                <h2>¿Listo para dejar una huella?</h2>
-                <p>Escríbenos y te acompañamos en cada paso del proceso de adopción.</p>
-                <a href="mailto:hola@huellanatural.pe" class="btn btn-primary">Escríbenos</a>
+        <!-- CTA Final -->
+        <section class="cta-band">
+            <div class="container">
+                <div class="cta-inner">
+                    <h2>¿Listo para cambiar una vida?</h2>
+                    <p>Cientos de animales esperan por una segunda oportunidad. Adopta hoy mismo.</p>
+                    <a href="#mascotas" class="btn btn-primary">Iniciar Adopción</a>
+                </div>
             </div>
         </section>
-
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a href="#inicio" class="logo footer-logo">
-                    <svg class="logo-paw" aria-hidden="true">
-                    <use href="#icon-paw"></use>
-                    </svg>
-                    <span>Huella Natural</span>
-                </a>
-                <p>Cuidado animal con raíces. Un espacio donde cada mascota encuentra su lugar.</p>
-                <div class="social-links">
-                    <a href="#" aria-label="Instagram">Ig</a>
-                    <a href="#" aria-label="Facebook">Fb</a>
-                    <a href="#" aria-label="TikTok">Tt</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <svg class="logo-paw"><use href="#icon-paw"></use></svg>
+                        Huella Natural
+                    </a>
+                    <p>Dedicados a dar una segunda oportunidad a animales en situación de vulnerabilidad.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#mascotas">Mascotas</a>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#cuidados">Cuidados</a>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Términos y condiciones</a>
+                    <a href="#">Política de privacidad</a>
+                    <a href="#">Preguntas frecuentes</a>
+                </div>
+
+                <div class="footer-col footer-newsletter">
+                    <h4>Boletín</h4>
+                    <p>Recibe noticias sobre rescates y eventos.</p>
+                    <form onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Tu correo electrónico" required>
+                        <button type="submit">Unirme</button>
+                    </form>
                 </div>
             </div>
 
-            <div class="footer-col">
-                <h4>Explora</h4>
-                <a href="#inicio">Inicio</a>
-                <a href="#mascotas">Mascotas</a>
-                <a href="#cuidados">Cuidados</a>
-                <a href="#adopcion">Adopción</a>
+            <div class="footer-bottom">
+                <div class="paw-divider-small">
+                    <svg><use href="#icon-paw"></use></svg>
+                    <svg><use href="#icon-paw"></use></svg>
+                    <svg><use href="#icon-paw"></use></svg>
+                </div>
+                <p>&copy; Huella Natural. Todos los derechos reservados.</p>
             </div>
-
-            <div class="footer-col">
-                <h4>Contacto</h4>
-                <p>Av. Los Robles 245, Lima</p>
-                <p>+51 987 654 321</p>
-                <p>hola@huellanatural.pe</p>
-                <p>Mar – Dom, 9:00 a 17:00</p>
-            </div>
-
-            <div class="footer-col footer-newsletter">
-                <h4>Novedades</h4>
-                <p>Recibe noticias de nuevas mascotas y consejos de cuidado.</p>
-                <form id="newsletter-form">
-                    <input type="email" placeholder="tu@correo.com" required aria-label="Correo electrónico">
-                    <button type="submit">Suscribirme</button>
-                </form>
-            </div>
-        </div>
-
-        <div class="footer-bottom container">
-            <div class="paw-divider-small" aria-hidden="true">
-                <svg>
-                <use href="#icon-paw"></use>
-                </svg>
-                <svg>
-                <use href="#icon-paw"></use>
-                </svg>
-                <svg>
-                <use href="#icon-paw"></use>
-                </svg>
-            </div>
-            <p>© 2026 Huella Natural. Hecho con cariño para quienes no tienen voz.</p>
         </div>
     </footer>
 
+    <!-- Enlace al Script de JavaScript (Debes tener tu archivo script.js guardado junto a este html) -->
     <script src="script.js"></script>
 </body>
-
-</html><section id="servicios"><h2>Nuestros Servicios de Mascotas</h2><p>Ofrecemos baño, corte y veterinaria.</p></section>
+</html>

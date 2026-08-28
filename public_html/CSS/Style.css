@@ -821,3 +821,100 @@ button {
         animation: none !important;
     }
 }
+.services {
+    padding: 100px 0;
+    background: var(--color-bg);
+}
+.services-grid {
+    margin-top: 46px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+.service-card {
+    background: var(--color-cream);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+}
+.service-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 12px;
+}
+@media (max-width: 720px) {
+    .services-grid { grid-template-columns: 1fr; }
+}
+/* ==========================================================================
+   Estilos para Filtro de Mascotas y Sección de Servicios
+   ========================================================================== */
+
+/* Botones de Filtro */
+.filter-buttons {
+    display: flex;
+    gap: 12px;
+    margin: 24px 0 36px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: var(--color-cream);
+    border: 2px solid var(--color-forest);
+    color: var(--color-forest);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--color-forest);
+    color: var(--color-cream);
+}
+
+/* Ocultar tarjetas filtradas */
+.pet-card.hide {
+    display: none;
+}
+
+/* Sección de Servicios */
+.services {
+    padding: 100px 0;
+    background: var(--color-bg);
+}
+
+.services-grid {
+    margin-top: 46px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+.service-card {
+    background: var(--color-cream);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+}
+
+.service-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 720px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
